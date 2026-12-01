@@ -174,7 +174,7 @@ const PROJECT_LIST = [
   { href: "projects/fjallraven", img: "img/fjallraven/fjallraven-poster.webp", top: true },
   { href: "projects/sambla-intern", img: "img/sambla/sambla-monkey.webp" },
   { href: "projects/alfabetet", img: "img/alfabetet/poster-card.webp", top: true },
-  { href: "projects/sadelscanner", img: "img/sadelscanner/sadelscanner-app.webp" },
+  { href: "projects/sadelscanner", img: "img/sadelscanner/sadelscanner-duo.webp" },
 ];
 // The untitled illustration cards belong to this project.
 const ILLUSTRATION_HREF = "projects/sambla";
